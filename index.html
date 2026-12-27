@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2ec">
+  <title>Христина & Василь — запрошення на весілля</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f5f2ec;--ink:#252722;--muted:#77786f;--line:#d9d5cc;--accent:#9a806b}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif}
+    .topline{height:5px;background:var(--ink)}
+    .wrap{width:min(100% - 40px,780px);margin:auto}
+    .hero{min-height:94svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:70px 0 55px;position:relative}
+    .eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted)}
+    h1{font:400 clamp(48px,10vw,92px)/1.05 "Playfair Display",serif;letter-spacing:-.045em;margin:34px 0 18px}
+    h1 span{display:block;font-style:italic;color:var(--accent);font-size:.72em;margin:9px 0}
+    .hero-sub{font:italic 20px "Playfair Display",serif;color:var(--muted);margin:0}
+    .rule{width:46px;height:1px;background:var(--accent);margin:34px auto}
+    .date-placeholder{font-size:11px;letter-spacing:.2em;text-transform:uppercase}
+    .scroll{position:absolute;bottom:26px;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+    section{padding:76px 0;border-top:1px solid var(--line)}
+    .section-label{text-align:center;color:var(--accent);font-size:10px;letter-spacing:.25em;text-transform:uppercase}
+    h2{text-align:center;font:400 clamp(32px,6vw,48px)/1.2 "Playfair Display",serif;margin:17px 0 20px}
+    .intro{text-align:center;max-width:520px;margin:0 auto;color:var(--muted);font:italic 18px/1.7 "Playfair Display",serif}
+    .photo-placeholder{margin:42px auto 0;max-width:600px;aspect-ratio:5/4;background:linear-gradient(135deg,#e5dfd4,#cfc5b6);display:grid;place-items:center;color:#726b60;text-align:center;padding:25px}
+    .photo-placeholder span{font:italic 19px "Playfair Display",serif}
+    .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:520px;margin:36px auto 0}
+    .timebox{border-top:1px solid var(--line);padding:18px 4px 0;text-align:center}
+    .timebox strong{display:block;font:400 clamp(28px,6vw,42px) "Playfair Display",serif}
+    .timebox small{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+    .timeline{max-width:520px;margin:38px auto 0}
+    .event{display:grid;grid-template-columns:90px 1fr;gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+    .event time{font:italic 20px "Playfair Display",serif;color:var(--accent)}
+    .event strong{font-size:13px;font-weight:500}
+    .event p{font-size:12px;color:var(--muted);margin:6px 0 0;line-height:1.6}
+    .venue{text-align:center;margin:35px auto 0}
+    .venue-name{font:italic 25px "Playfair Display",serif}
+    .venue-address{color:var(--muted);font-size:12px;line-height:1.7;margin:12px auto 22px;max-width:360px}
+    .button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 25px;background:var(--ink);color:white;text-decoration:none;font-size:10px;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--ink);transition:.2s}
+    .button:hover{background:transparent;color:var(--ink)}
+    .rsvp{max-width:480px;margin:35px auto 0}
+    .guest-name{text-align:center;font:italic 25px "Playfair Display",serif;margin-bottom:8px}
+    .guest-note{text-align:center;color:var(--muted);font-size:12px;margin-bottom:25px}
+    .choice{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .choice button{min-height:48px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-size:11px;cursor:pointer}
+    .choice button.selected{background:var(--ink);color:white;border-color:var(--ink)}
+    .rsvp-status{text-align:center;min-height:22px;margin-top:17px;font-size:12px;color:var(--accent)}
+    footer{text-align:center;padding:65px 20px 80px;border-top:1px solid var(--line)}
+    footer .names{font:italic 30px "Playfair Display",serif}
+    footer p{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:15px}
+    @media(max-width:480px){.wrap{width:min(100% - 32px,780px)}section{padding:62px 0}.event{grid-template-columns:70px 1fr;gap:12px}.countdown{gap:4px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <main>
+    <header class="hero wrap">
+      <div class="eyebrow">Запрошення на весілля</div>
+      <h1>Христина <span>&</span> Василь</h1>
+      <p class="hero-sub">Будемо щасливі розділити цей день з вами</p>
+      <div class="rule"></div>
+      <div class="date-placeholder">Дата весілля — незабаром</div>
+      <div class="scroll">Гортайте вниз</div>
+    </header>
+
+    <section>
+      <div class="wrap">
+        <div class="section-label">Наш особливий день</div>
+        <h2 id="greeting">Дорогі гості!</h2>
+        <p class="intro" id="inviteText">Ми вирішили поєднати наші серця та хочемо, щоб поруч із нами були найближчі люди. Запрошуємо вас розділити радість цього дня.</p>
+        <div class="photo-placeholder"><span>Тут буде ваша спільна фотографія</span></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-label">З нетерпінням чекаємо</div>
+        <h2>До нашого дня</h2>
+        <p class="intro">Зворотний відлік до початку святкування</p>
+        <div class="countdown">
+          <div class="timebox"><strong id="days">—</strong><small>днів</small></div>
+          <div class="timebox"><strong id="hours">—</strong><small>годин</small></div>
+          <div class="timebox"><strong id="minutes">—</strong><small>хвилин</small></div>
+          <div class="timebox"><strong id="seconds">—</strong><small>секунд</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-label">План святкування</div>
+        <h2>Як мине цей день</h2>
+        <div class="timeline">
+          <div class="event"><time>Час</time><div><strong>Зустріч гостей</strong><p>Місце та деталі події додамо.</p></div></div>
+          <div class="event"><time>Час</time><div><strong>Весільна церемонія</strong><p>Разом станемо свідками найважливішої миті.</p></div></div>
+          <div class="event"><time>Час</time><div><strong>Святкова вечеря</strong><p>Теплі слова, смачна вечеря та танці.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-label">Місце зустрічі</div>
+        <h2>Де святкуємо</h2>
+        <div class="venue">
+          <div class="venue-name" id="venueName">Назва локації</div>
+          <div class="venue-address" id="venueAddress">Адресу та точку на карті додамо після уточнення місця проведення.</div>
+          <a class="button" id="mapsButton" href="https://www.google.com/maps" target="_blank" rel="noopener">Відкрити Google Maps</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-label">Будь ласка, дайте відповідь</div>
+        <h2>Чи будете з нами?</h2>
+        <div class="rsvp">
+          <div class="guest-name" id="guestName">Ваше ім’я з’явиться тут</div>
+          <div class="guest-note" id="guestCount">Персональне запрошення · кількість місць уточнюється</div>
+          <div class="choice">
+            <button type="button" data-answer="yes">З радістю буду</button>
+            <button type="button" data-answer="no">На жаль, не зможу</button>
+          </div>
+          <div class="rsvp-status" id="rsvpStatus">Демо-режим: відповіді поки не зберігаються.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="names">Христина & Василь</div>
+    <p>З любов’ю чекаємо на зустріч</p>
+  </footer>
+  <script>
+    // Тимчасова персоналізація через параметри посилання:
+    // ?to=Іван%20та%20Олена&count=2
+    const params = new URLSearchParams(location.search);
+    const to = params.get('to');
+    const count = params.get('count');
+    if (to) {
+      document.getElementById('greeting').textContent = `Дорогі ${to}!`;
+      document.getElementById('guestName').textContent = to;
+    } else {
+      document.getElementById('guestName').textContent = 'Дорогі гості';
+    }
+    if (count) document.getElementById('guestCount').textContent = `Для вас зарезервовано місць: ${count}`;
+
+    // Дату задаємо після узгодження. Формат: YYYY-MM-DDTHH:MM:SS
+    const weddingDate = null;
+    function tick(){
+      if(!weddingDate) return;
+      const diff = new Date(weddingDate).getTime() - Date.now();
+      const vals = diff <= 0 ? [0,0,0,0] : [
+        Math.floor(diff/86400000), Math.floor(diff%86400000/3600000),
+        Math.floor(diff%3600000/60000), Math.floor(diff%60000/1000)
+      ];
+      ['days','hours','minutes','seconds'].forEach((id,i)=>document.getElementById(id).textContent=String(vals[i]).padStart(2,'0'));
+    }
+    tick(); setInterval(tick,1000);
+
+    // RSVP тут лише демонстраційний. Після підключення бази даних відповіді зберігатимуться.
+    document.querySelectorAll('.choice button').forEach(btn => btn.addEventListener('click', () => {
+      document.querySelectorAll('.choice button').forEach(b=>b.classList.remove('selected'));
+      btn.classList.add('selected');
+      document.getElementById('rsvpStatus').textContent = 'Дякуємо! У фінальній версії відповідь буде збережена.';
+    }));
+  </script>
+</body>
+</html>
